@@ -1,7 +1,8 @@
 | 代号 | 型号 | 正式名称 | 对外称呼 |
 | ---- | ---- | -------- | -------- |
 | - | `YQ601`<br>`YQ603`<br>`YQ605`<br>`YQ607` | Smartisan U1 | 坚果手机 |
-| `colombo` | - | - | Smartisan M1 |
+| `surabaya` | `SM901` | Smartisan M1| Smartisan M1 |
+| `colombo` | - | Smartisan M1L | Smartisan M1L |
 | `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro | 坚果手机 Pro |
 | `odin_cmcc` | - | - | - |
 | `osborn` | `OS105` | Smartisan U3 Pro | 坚果手机 Pro 2 |
