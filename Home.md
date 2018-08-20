@@ -2,7 +2,7 @@
 | ---- | ---- | -------- | -------- |
 | - | `SM701` | Smartisan T1 | Smartisan T1 |
 | `msm8916_32`<br>-<br>-<br>`msm8916_32_cdma` | `YQ601`<br>`YQ603`<br>`YQ605`<br>`YQ607` | Smartisan U1 | 坚果手机 |
-| `icesky_msm8992` | - | Smartisan T2 | Smartisan T2 |
+| `icesky_msm8992` | `SM801` | Smartisan T2 | Smartisan T2 |
 | `surabaya` | `SM901` | Smartisan M1| Smartisan M1 |
 | `colombo` | `SM919` | Smartisan M1L | Smartisan M1L |
 | `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro | 坚果手机 Pro |
