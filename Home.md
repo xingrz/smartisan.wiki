@@ -12,6 +12,6 @@
 | `osborn_cmcc` | - | - | (移动版) |
 | `oscar` | `OC105` | Smartisan U3 | 坚果手机 3 |
 | `oscar_cmcc` | - | - | (移动版) |
-| `trident` | `DE106` | - | 坚果手机 R1 |
+| `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
 | `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
 | `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
