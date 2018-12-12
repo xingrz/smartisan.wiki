@@ -15,3 +15,13 @@
 | `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
 | `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
 | `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
+
+---
+
+注：坚果 Pro 的代号
+
+| 容量 | SoC | NFC | 型号 |
+| ---- | --- | --- | ---- |
+|  32 GB | 骁龙 625 | ✕ | `OC103` |
+|  64 GB | 骁龙 626 | ✕ | `OC103` |
+| 128 GB | 骁龙 626 | ✓ | `OC105` |
