@@ -22,7 +22,7 @@
 
 | 容量 | SoC | NFC | 型号 | hw_version | model |
 | ---- | --- | --- | ---- | ---- | ---- |
-|  32 GB | 骁龙 625 | ✕ | `OD103` | `REL` | `primary` ｜
-|  64 GB | 骁龙 626 | ✕ | `OD103` | `REL` | `standard` ｜
-|  64 GB | 骁龙 626 | ✕ | `OD105` | `REL-SPLIT` | `advanced2` ｜
-| 128 GB | 骁龙 626 | ✓ | `OD105` | `REL-SPLIT` | `advanced1` ｜
+|  32 GB | 骁龙 625 | ✕ | `OD103` | `REL` | `primary` |
+|  64 GB | 骁龙 626 | ✕ | `OD103` | `REL` | `standard` |
+|  64 GB | 骁龙 626 | ✕ | `OD105` | `REL-SPLIT` | `advanced2` |
+| 128 GB | 骁龙 626 | ✓ | `OD105` | `REL-SPLIT` | `advanced1` |
