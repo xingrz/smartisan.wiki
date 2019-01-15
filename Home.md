@@ -1,20 +1,20 @@
-| 代号 | 型号 | 正式名称 | 对外称呼 |
-| ---- | ---- | -------- | -------- |
-| `msm8974sfo`<br>`msm8974sfo_lte` | `SM701`<br>`SM705` | Smartisan T1 | Smartisan T1 |
-| `msm8916_32`<br>`msm8916_32_younger`<br>`msm8916_32_603`<br>`msm8916_32_603_younger`<br>`msm8916_32_cmcc`<br>`msm8916_32_cmcc_younger`<br>`msm8916_32_cdma`<br>`msm8916_32_cdma_younger` | `YQ601`<br><br>`YQ603`<br><br>`YQ605`<br><br>`YQ607` | Smartisan U1 | 坚果手机<br>文青版坚果手机 |
-| `icesky_msm8992` | `SM801` | Smartisan T2 | Smartisan T2 |
-| `surabaya` | `SM901` | Smartisan M1| Smartisan M1 |
-| `colombo` | `SM919` | Smartisan M1L | Smartisan M1L |
-| `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro | 坚果手机 Pro |
-| `odin_ct` | - | - | (电信版) |
-| `odin_cmcc` | - | - | (移动版) |
-| `osborn` | `OS105` | Smartisan U3 Pro | 坚果手机 Pro 2 |
-| `osborn_cmcc` | - | - | (移动版) |
-| `oscar` | `OC105` | Smartisan U3 | 坚果手机 3 |
-| `oscar_cmcc` | `OC106` | - | (移动版) |
-| `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
-| `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
-| `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
+| 代号 | 型号 | 正式名称 | 对外称呼 | CAF tag |
+| ---- | ---- | -------- | -------- | ------- |
+| `msm8974sfo`<br>`msm8974sfo_lte` | `SM701`<br>`SM705` | Smartisan T1 | Smartisan T1 | |
+| `msm8916_32`<br>`msm8916_32_younger`<br>`msm8916_32_603`<br>`msm8916_32_603_younger`<br>`msm8916_32_cmcc`<br>`msm8916_32_cmcc_younger`<br>`msm8916_32_cdma`<br>`msm8916_32_cdma_younger` | `YQ601`<br><br>`YQ603`<br><br>`YQ605`<br><br>`YQ607` | Smartisan U1 | 坚果手机<br>文青版坚果手机 | |
+| `icesky_msm8992` | `SM801` | Smartisan T2 | Smartisan T2 | |
+| `surabaya` | `SM901` | Smartisan M1| Smartisan M1 | |
+| `colombo` | `SM919` | Smartisan M1L | Smartisan M1L | |
+| `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro | 坚果手机 Pro | `LA.UM.5.6.r1-02300-89xx.0` |
+| `odin_ct` | - | - | (电信版) | |
+| `odin_cmcc` | - | - | (移动版) | |
+| `osborn` | `OS105` | Smartisan U3 Pro | 坚果手机 Pro 2 | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) |
+| `osborn_cmcc` | - | - | (移动版) | |
+| `oscar` | `OC105` | Smartisan U3 | 坚果手机 3 | `LA.UM.5.6.r1-06000-89xx.0` |
+| `oscar_cmcc` | `OC106` | - | (移动版) | |
+| `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 | |
+| `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 | `LA.UM.6.1.r1-11800-sdm660.0` |
+| `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S | |
 
 ---
 
