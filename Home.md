@@ -25,11 +25,13 @@
 |  64 GB | 骁龙 626 | ✕ | `OD105` | `REL-SPLIT` | `advanced2` |
 | 128 GB | 骁龙 626 | ✓ | `OD105` | `REL-SPLIT` | `advanced1` |
 
-## CAF
+## 内核
 
-| 代号 | tag |
-| --- | --- |
-| `odin` | `LA.UM.5.6.r1-02300-89xx.0` |
-| `osborn` | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) |
-| `oscar` | `LA.UM.5.6.r1-06000-89xx.0` |
-| `oxford` | `LA.UM.6.1.r1-11800-sdm660.0` |
+[All Branches](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/branches/all)
+
+| 代号 | Tag | Source |
+| --- | --- | ------ |
+| `odin` | `LA.UM.5.6.r1-02300-89xx.0` | [U2ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2ProKernel) |
+| `osborn` | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) | [U3ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3ProKernel)<br>- |
+| `oscar` | `LA.UM.5.6.r1-06000-89xx.0` | [U3Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3Kernel) |
+| `oxford` | `LA.UM.6.1.r1-11800-sdm660.0` | - |
