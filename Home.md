@@ -31,6 +31,7 @@
 
 | 代号 | Tag | Source |
 | --- | --- | ------ |
+| `icesky` | `LA.BF64.1.2.1-06620-8x94.0` | [T2Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/T2Kernel)
 | `surabaya`<br>`colombo` | `LA.HB.1.3.2-19600-8x96.0` | [M1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/M1Kernel) |
 | `odin` | `LA.UM.5.6.r1-02300-89xx.0` | [U2ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2ProKernel) |
 | `osborn` | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) | [U3ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3ProKernel)<br>- |
