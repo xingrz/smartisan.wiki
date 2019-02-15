@@ -37,3 +37,4 @@
 | `osborn` | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) | [U3ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3ProKernel)<br>- |
 | `oscar` | `LA.UM.5.6.r1-06000-89xx.0` | [U3Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3Kernel) |
 | `oxford` | `LA.UM.6.1.r1-11800-sdm660.0` | - |
+| `ocean` | `LA.UM.6.8.r1-05400-SDM710.0` | [U2Pro2S-Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2Pro2S-Kernel) |
