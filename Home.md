@@ -31,7 +31,7 @@
 
 | 代号 | Tag | Source |
 | --- | --- | ------ |
-| `sfo` | ? | [T1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/T1Kernel) |
+| `sfo` | `LNX.LA.3.5.1.5-00800-8x74.0` | [T1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/T1Kernel) |
 | `nut` | ? (1.x)<br>`LA.BR.1.2.4-03710-8x16.0` (2.5) | -<br>[U1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U1Kernel) |
 | `icesky` | `LA.BF64.1.2.1-06620-8x94.0` | [T2Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/T2Kernel) |
 | `surabaya`<br>`colombo` | `LA.HB.1.3.2-19600-8x96.0` | [M1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/M1Kernel) |
