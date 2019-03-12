@@ -39,8 +39,8 @@
 | U3 Pro | `LA.UM.6.1.r1-09900-sdm660.0` (4.x)<br>`LA.UM.6.1.r1-11800-sdm660.0` (6.x) | [U3ProKernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3ProKernel)<br>- |
 | U3 | `LA.UM.5.6.r1-06000-89xx.0` | [U3Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U3Kernel) |
 | U3 Pro SE | `LA.UM.6.1.r1-11800-sdm660.0` | - |
-| R1 | `LA.UM.6.3.r4-03300-sdm845.0` | [R1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/R1Kernel) |
-| Pro 2S | `LA.UM.6.8.r1-05400-SDM710.0` | [U2Pro2S-Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2Pro2S-Kernel) |
+| R1 | `LA.UM.6.3.r4-03300-sdm845.0`<sup>*</sup> | [R1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/R1Kernel) |
+| Pro 2S | `LA.UM.6.8.r1-05400-SDM710.0`<sup>*</sup> | [U2Pro2S-Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2Pro2S-Kernel) |
 
 注：SDM845 和 SDM710 早期高通未打 tag。较为接近的 commit 如下：
 
@@ -48,3 +48,8 @@
 
 * msm-4.9: [20bbf9201fe7f304210caa531e3f086f6bd7cad7](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=20bbf9201fe7f304210caa531e3f086f6bd7cad7)
 * audio-kernel: [abb5fbe074e85746adeceed97d473c05aa262751](https://source.codeaurora.org/quic/la/platform/vendor/opensource/audio-kernel/log/?h=abb5fbe074e85746adeceed97d473c05aa262751)
+
+**`LA.UM.6.8.r1-05400-SDM710.0`**
+
+* msm-4.9: [6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc)
+* audio-kernel: 厂商未开源
