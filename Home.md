@@ -46,10 +46,10 @@
 
 **`LA.UM.6.3.r4-03300-sdm845.0`**
 
-* msm-4.9: [20bbf9201fe7f304210caa531e3f086f6bd7cad7](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=20bbf9201fe7f304210caa531e3f086f6bd7cad7)
-* audio-kernel: [abb5fbe074e85746adeceed97d473c05aa262751](https://source.codeaurora.org/quic/la/platform/vendor/opensource/audio-kernel/log/?h=abb5fbe074e85746adeceed97d473c05aa262751)
+* msm-4.9: [`20bbf9201fe7f304210caa531e3f086f6bd7cad7`](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=20bbf9201fe7f304210caa531e3f086f6bd7cad7)
+* audio-kernel: [`abb5fbe074e85746adeceed97d473c05aa262751`](https://source.codeaurora.org/quic/la/platform/vendor/opensource/audio-kernel/log/?h=abb5fbe074e85746adeceed97d473c05aa262751)
 
 **`LA.UM.6.8.r1-05400-SDM710.0`**
 
-* msm-4.9: [6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc)
+* msm-4.9: [`6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc`](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc)
 * audio-kernel: 厂商未开源
