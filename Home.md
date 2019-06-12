@@ -52,4 +52,4 @@
 **`LA.UM.6.8.r1-05400-SDM710.0`**
 
 * msm-4.9: [`6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc`](https://source.codeaurora.org/quic/la/kernel/msm-4.9/log/?h=6e7a43e92488ce9cdb2c07a9e84ce6f02c032fbc)
-* audio-kernel: 厂商未开源
+* audio-kernel: [`d6c50721e42a5f09e701daea7625c407c90e2686`](https://source.codeaurora.org/quic/la/platform/vendor/opensource/audio-kernel/log/?h=d6c50721e42a5f09e701daea7625c407c90e2686)
