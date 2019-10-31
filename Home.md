@@ -15,6 +15,7 @@
 | `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
 | `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
 | `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
+| `delta` | `DT1901A` | Smartisan Pro 3 | 坚果手机 Pro 3 |
 
 ### 坚果 Pro 的代号
 
@@ -41,6 +42,7 @@
 | U3 Pro SE | `LA.UM.6.1.r1-11800-sdm660.0` | - |
 | R1 | `LA.UM.6.3.r4-03300-sdm845.0`<sup>*</sup> | [R1Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/R1Kernel) |
 | Pro 2S | `LA.UM.6.8.r1-05400-SDM710.0`<sup>*</sup> | [U2Pro2S-Kernel](https://github.com/SmartisanTech/SmartisanOS_Kernel_Source/tree/U2Pro2S-Kernel) |
+| Pro 3 | `LA.UM.7.1.r1-15800-sm8150.0` | |
 
 注：SDM845 和 SDM710 早期高通未打 tag。较为接近的 commit 如下：
 
