@@ -15,7 +15,7 @@
 | `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
 | `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
 | `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
-| `delta` | `DT1901A` | Smartisan Pro 3 | 坚果手机 Pro 3 |
+| `delta` | `DT1901A`<br>`DT1902A` | Smartisan Pro 3 | 坚果手机 Pro 3 |
 
 ### 坚果 Pro 的代号
 
@@ -25,6 +25,14 @@
 |  64 GB | 骁龙 626 | ✕ | `OD103` | `REL` | `standard` |
 |  64 GB | 骁龙 626 | ✕ | `OD105` | `REL-SPLIT` | `advanced2` |
 | 128 GB | 骁龙 626 | ✓ | `OD105` | `REL-SPLIT` | `advanced1` |
+
+### 坚果 Pro 3 的代号
+
+| 内存 | 存储 | 型号 |
+| ---- | ---- | ---- |
+| 8 GB | 128 GB / UFS 2.1 | `DT1901A` |
+| 8 GB | 256 GB / UFS 3.0 | `DT1902A` |
+| 12 GB | 256 GB / UFS 3.0 | `DT1902A` |
 
 ## 内核
 
