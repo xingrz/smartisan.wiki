@@ -1,20 +1,20 @@
 | 代号 | 型号 | 正式名称 | 对外称呼 |
 | ---- | ---- | -------- | -------- |
-| `msm8974sfo`<br>`msm8974sfo_lte` | `SM701`<br>`SM705` | Smartisan T1 | Smartisan T1 |
-| `msm8916_32`<br>`msm8916_32_younger`<br>`msm8916_32_603`<br>`msm8916_32_603_younger`<br>`msm8916_32_cmcc`<br>`msm8916_32_cmcc_younger`<br>`msm8916_32_cdma`<br>`msm8916_32_cdma_younger` | `YQ601`<br><br>`YQ603`<br><br>`YQ605`<br><br>`YQ607` | Smartisan U1 | 坚果手机<br>文青版坚果手机 |
-| `icesky_msm8992` | `SM801` | Smartisan T2 | Smartisan T2 |
-| `surabaya` | `SM901` | Smartisan M1| Smartisan M1 |
-| `colombo` | `SM919` | Smartisan M1L | Smartisan M1L |
-| `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro | 坚果手机 Pro |
+| `msm8974sfo`<br>`msm8974sfo_lte` | `SM701`<br>`SM705` | Smartisan T1<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dsfo) | Smartisan T1 |
+| `msm8916_32`<br>`msm8916_32_younger`<br>`msm8916_32_603`<br>`msm8916_32_603_younger`<br>`msm8916_32_cmcc`<br>`msm8916_32_cmcc_younger`<br>`msm8916_32_cdma`<br>`msm8916_32_cdma_younger` | `YQ601`<br><br>`YQ603`<br><br>`YQ605`<br><br>`YQ607` | Smartisan U1<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dnut) | 坚果手机<br>文青版坚果手机 |
+| `icesky_msm8992` | `SM801` | Smartisan T2<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dicesky) | Smartisan T2 |
+| `surabaya` | `SM901` | Smartisan M1<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dsurabaya) | Smartisan M1 |
+| `colombo` | `SM919` | Smartisan M1L<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dcolombo) | Smartisan M1L |
+| `odin` | `OD103`<br>`OD105` | Smartisan U2 Pro<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dodin) | 坚果手机 Pro |
 | `odin_ct` | - | - | (电信版) |
 | `odin_cmcc` | - | - | (移动版) |
-| `osborn` | `OS105` | Smartisan U3 Pro | 坚果手机 Pro 2 |
+| `osborn` | `OS105` | Smartisan U3 Pro<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dosborn) | 坚果手机 Pro 2 |
 | `osborn_cmcc` | - | - | (移动版) | |
-| `oscar` | `OC105` | Smartisan U3 | 坚果手机 3 |
+| `oscar` | `OC105` | Smartisan U3<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Doscar) | 坚果手机 3 |
 | `oscar_cmcc` | `OC106` | - | (移动版) |
-| `trident` | `DE106` | Smartisan R1 | 坚果手机 R1 |
-| `oxford` | `OS103` | Smartisan U3 Pro SE | 坚果手机 Pro 2 特别版 |
-| `ocean` | `OE106` | Smartisan Pro 2S | 坚果手机 Pro 2S |
+| `trident` | `DE106` | Smartisan R1<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Dtrident) | 坚果手机 R1 |
+| `oxford` | `OS103` | Smartisan U3 Pro SE<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Doxford) | 坚果手机 Pro 2 特别版 |
+| `ocean` | `OE106` | Smartisan Pro 2S<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Docean) | 坚果手机 Pro 2S |
 | `delta` | `DT1901A`<br>`DT1902A` | Smartisan Pro 3 | 坚果手机 Pro 3 |
 
 ### 坚果 Pro 的代号
