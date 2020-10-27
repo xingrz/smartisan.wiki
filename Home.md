@@ -16,7 +16,7 @@
 | `oxford` | `OS103` | Smartisan U3 Pro SE<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Doxford) | 坚果手机 Pro 2 特别版 |
 | `ocean` | `OE106` | Smartisan Pro 2S<br>![](https://img.shields.io/badge/dynamic/json?style=flat-square&color=1976f2&label=MoKee&query=%24.count&suffix=%20installs&url=https%3A%2F%2Fstats-api.xingrz.me%2Fdata%3Fdevice%3Docean) | 坚果手机 Pro 2S |
 | `delta` | `DT1901A`<br>`DT1902A` | Smartisan Pro 3 | 坚果手机 Pro 3 |
-| | `DT2002C` | Smartisan R2 | 坚果手机 R2 |
+| `darwin` | `DT2002C` | Smartisan R2 | 坚果手机 R2 |
 
 ### 坚果 Pro 的代号
 
